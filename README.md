@@ -10,3 +10,18 @@
 
 ### 연락처
 📫 kmh0427@gmail.com
+
+---
+
+## Hi, I'm Myunghyun Kim 👋
+
+I build integration platforms that connect systems, and the infrastructure they run on.
+
+### Open source
+I contribute to [OpenArtifact](https://github.com/openartifact/openartifact), a self-hosted artifact repository for many package formats.
+- Package format handling, including Docker, npm and Maven
+- Security scanning and vulnerability assessment
+- Storage tiering, cleanup policies and audit log performance
+
+### Contact
+📫 kmh0427@gmail.com
